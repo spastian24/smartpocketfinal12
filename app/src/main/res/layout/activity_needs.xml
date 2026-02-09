@@ -65,7 +65,7 @@
                 android:gravity="center"
                 >
                 <EditText
-                    android:id="@+id/wantsAmount"
+                    android:id="@+id/needsAmount"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:background="@android:color/transparent"
@@ -76,47 +76,19 @@
             </RelativeLayout>
         </androidx.cardview.widget.CardView>
 
-        <GridLayout
+        <ScrollView
             android:layout_width="match_parent"
             android:layout_height="280dp"
-            android:columnCount="1"
-            android:layout_marginVertical="20dp"
-            >
+            android:layout_marginVertical="20dp">
 
-            <com.google.android.material.card.MaterialCardView
+            <GridLayout
+                android:id="@+id/needsItemsGrid"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                app:strokeColor="@color/blue"
-                app:strokeWidth="2dp"
-                android:layout_marginTop="5dp"
-                android:layout_marginBottom="5dp"
-                app:cardBackgroundColor="@android:color/transparent"
-                >
-                <RelativeLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="50dp"
-                    android:paddingHorizontal="16dp"
-                    >
-                    <TextView
-                        android:id="@+id/food"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Food:"
-                        android:textColor="@color/white"
-                        android:textStyle="bold"
-                        android:layout_centerVertical="true"
-                        />
-                    <EditText
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:hint="Amount"
-                        android:background="@android:color/transparent"
-                        android:textColor="@color/white"
-                        />
-                </RelativeLayout>
-            </com.google.android.material.card.MaterialCardView>
+                android:columnCount="1">
 
-        </GridLayout>
+            </GridLayout>
+        </ScrollView>
         <TextView
             android:layout_width="260dp"
             android:layout_height="wrap_content"
@@ -137,7 +109,7 @@
                 android:gravity="center"
                 >
                 <TextView
-                    android:id="@+id/wantsAmount"
+                    android:id="@+id/remainingMoney"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="₱5,000.00"
@@ -154,6 +126,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Add"
+                android:id="@+id/addItem"
                 android:textStyle="bold"
                 android:textSize="20sp"
                 android:background="@android:color/transparent"/>
